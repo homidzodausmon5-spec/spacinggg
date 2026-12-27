@@ -1,0 +1,253 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    color: #222;
+    text-decoration: none;
+}
+
+h1,
+.hello,
+.heading b {
+    color: #012169;
+}
+
+.wrapper {
+    width: 90%;
+    max-width: 1140px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.top-bar,
+.menu,
+.intro,
+.skill-row,
+.gallery,
+.social-row {
+    display: flex;
+    align-items: center;
+}
+
+.top-bar,
+.intro,
+.social-row {
+    justify-content: space-between;
+}
+
+.skill-row,
+.gallery {
+    justify-content: center;
+}
+
+.top-bar {
+    height: 148px;
+}
+
+.menu {
+    column-gap: 55px;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.menu .menu-button {
+    padding: 12px 18px;
+    border-radius: 8px;
+    background-color: #618af7;
+    color: #fff;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.hello {
+    font-size: 36px;
+}
+
+h1 {
+    margin-bottom: 45px;
+    font-size: 50px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.intro p {
+    color: #0a1a3a;
+    font-size: 23px;
+    line-height: 1.5;
+}
+
+.heading {
+    padding: 130px 0 60px;
+    color: #14278f;
+    font-size: 36px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.heading b {
+    font-weight: 600;
+}
+
+.heading-wide {
+    padding-bottom: 30px;
+    letter-spacing: 4px;
+}
+
+.skill-row {
+    column-gap: 50px;
+    row-gap: 25px;
+}
+
+.skill {
+    width: 346px;
+    padding: 20px 5px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.18);
+    text-align: center;
+}
+
+.skill img {
+    width: 225px;
+}
+
+.skill h3 {
+    margin-top: 8px;
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.skill strong {
+    font-weight: 600;
+}
+
+.skill span {
+    display: block;
+    font-size: 18px;
+}
+
+.gallery {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery img {
+    width: 33.33%;
+    align-self: flex-start;
+}
+
+.social-row {
+    flex-wrap: wrap;
+}
+
+.bottom {
+    position: relative;
+}
+
+.bottom img {
+    display: block;
+    width: 100%;
+    min-height: 100px;
+    object-fit: cover;
+}
+
+.bottom span {
+    position: absolute;
+    bottom: 36px;
+    width: 100%;
+    color: #fff;
+    font-size: 36px;
+    letter-spacing: 1px;
+    text-align: center;
+}
+@media (max-width: 550px) {
+    .top-bar {
+        height: 70px;
+    }
+
+    .top-bar::after {
+        content: "☰";
+        font-size: 28px;
+    }
+
+    .brand {
+        width: 130px;
+    }
+
+    .menu {
+        position: absolute;
+        visibility: hidden;
+        width: 0;
+        overflow: hidden;
+    }
+
+    .intro {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        row-gap: 25px;
+    }
+
+    .intro-photo {
+        width: 270px;
+        align-self: center; London 
+    }
+
+    .hello {
+        font-size: 22px;
+    }
+
+    h1 {
+        margin-bottom: 20px;
+        font-size: 24px;
+    }
+
+    .heading {
+        padding: 60px 0 25px;
+        font-size: 22px;
+        letter-spacing: 1px;
+    }
+
+    .skill-row,
+    .gallery,
+    .social-row {
+        flex-direction: column;
+    }
+
+    .skill {
+        width: 100%;
+    }
+
+    .skill h3 {
+        font-size: 21px;
+    }
+
+    .skill span {
+        font-size: 15px;
+    }
+
+    .gallery img {
+        width: 100%;
+        max-width: 409px;
+        align-self: center;
+    }
+ .social-row {
+        row-gap: 10px;
+    }
+
+    .social-row img {
+        width: 190px;
+    }
+
+    .bottom span {
+        bottom: 9px;
+        font-size: 15px;
+    }
+}
